@@ -90,30 +90,6 @@ The servo position is controlled by changing the PWM pulse width.
 
 The servo moves to the alert position after the 3-second detection period and returns to its initial position when the tilt condition is cleared.
 
-## Repository Structure
-
-```text
-FPGA-Tilt-Detection-System/
-│
-├── src/
-│   ├── top_system.vhd
-│   ├── clock_divider.vhd
-│   ├── counter_3s.vhd
-│   ├── FSM.vhd
-│   ├── seven_segment_driver.vhd
-│   ├── lcd.vhd
-│   └── servo.vhd
-│
-├── constraints/
-│   └── Basys3_Master.xdc
-│
-├── images/
-│   ├── project_setup.jpg
-│   └── system_demo.jpg
-│
-└── README.md
-```
-
 ## Implementation
 
 The project is developed using:
