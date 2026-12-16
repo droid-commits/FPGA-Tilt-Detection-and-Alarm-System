@@ -1,5 +1,6 @@
 # FPGA-Based Tilt Detection and Alarm System
-
+##
+You can visit my YT channel for further info on this project: @ipokrAt koçak
 ## Overview
 
 This project implements an FPGA-based tilt detection and alarm system using VHDL on a Basys 3 development board.
